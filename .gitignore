@@ -1,0 +1,66 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs and experiment trackers
+logs/
+*.log
+swanlog/
+wandb/
+runs/
+
+# Local datasets, generated datasets, and caches
+data/
+vtds/
+*.parquet
+*.mp4
+*.avi
+*.mov
+*.mkv
+.cache/
+**/.cache/
+
+# Model checkpoints, pretrained weights, and feature dumps
+checkpoint/
+outputs/
+sparsh/weights/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.npz
+*.npy
+
+# Temporary files
+tmp/
+temp/
+*.tmp
